@@ -13,12 +13,12 @@
 === User installation
 
 . Simply add Flux to `PATH`:
-.. `/lus/flare/projects/workflow_scaling/sfw/flux-core/bin/flux` +
-supported by
+.. `/lus/flare/projects/workflow_scaling/sfw/flux-core` +
+supported by:
 .. `/lus/flare/projects/workflow_scaling/sfw/Miniconda/311-Flux`
 . Remind Flux about our Miniconda: +
 `export LD_LIBRARY_PATH+=:$CONDA_PREFIX/lib`
-Be sure module `cray-pals` is loaded for `mpiexec`.
+. Be sure module `cray-pals` is loaded for `mpiexec`.
 
 === Examples
 
