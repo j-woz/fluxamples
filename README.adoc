@@ -1,0 +1,34 @@
+
+= Flux Examples
+
+== Aurora
+
+=== Build
+
+. Setup and activate a Miniconda for the dependencies
+. Run `sh prereqs.sh` to install the dependencies into the Miniconda
+. Run `source build-env.sh` to setup your build environment
+. `configure` and `make install` Flux
+
+=== User installation
+
+. Simply add Flux to `PATH`:
+.. `/lus/flare/projects/workflow_scaling/sfw/flux-core/bin/flux` +
+supported by
+.. `/lus/flare/projects/workflow_scaling/sfw/Miniconda/311-Flux`
+. Remind Flux about our Miniconda: +
+`export LD_LIBRARY_PATH+=:$CONDA_PREFIX/lib`
+Be sure module `cray-pals` is loaded for `mpiexec`.
+
+=== Examples
+
+`flux-hosts.sh`::
+Simply report hostnames
+
+`flux-batch-1.sh`::
+wip
+
+
+== References
+
+. https://slurm.schedmd.com/SLUG23/flux_in_slurm.pdf
