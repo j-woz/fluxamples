@@ -16,7 +16,9 @@ git@github.com:flux-framework/flux-core.git
 . Setup and activate a Miniconda for the dependencies
 . Run `sh prereqs.sh` to install the dependencies into the Miniconda
 . Run `source build-env.sh` to setup your build environment
-. `configure` and `make install` Flux
+. Run `configure --prefix PREFIX` - all other settings are in the environment
+. Run `make`
+. Run `make install`
 
 === User installation
 
