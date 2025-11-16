@@ -3,7 +3,10 @@
 # FLUX BATCH 1 SH
 
 set -x
-mpiexec -n 2 --pmi=pmi \
+
+
+
+mpiexec -n 2 -Sbroker.boot-method=libpmi2:/opt/cray/pe/pmi/6.1.15/lib/libpmi2.so \
         flux start \
         'flux resource info'
 # --test-size=2

@@ -17,8 +17,8 @@
 supported by:
 .. `/lus/flare/projects/workflow_scaling/sfw/Miniconda/311-Flux`
 . Remind Flux about our Miniconda: +
-`export LD_LIBRARY_PATH+=:$CONDA_PREFIX/lib`
-. Be sure module `cray-pals` is loaded for `mpiexec`.
+`export LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH`
+. Be sure module `cray-pals` is loaded for `mpiexec`
 
 === Examples
 
